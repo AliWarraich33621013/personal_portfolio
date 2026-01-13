@@ -109,7 +109,7 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
               >
-                Hi, I'm{" "}
+                Hi, I&apos;m{" "}
                 <span className="text-gradient">Ali Haider</span>
               </motion.h1>
 
@@ -119,7 +119,7 @@ export default function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
               >
-                <span className="text-foreground/70">I'm a </span>
+                <span className="text-foreground/70">I&apos;m a </span>
                 <span className="text-primary ml-2 min-w-[300px] text-left">
                   {displayText}
                   <span className="animate-pulse">|</span>
