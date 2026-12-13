@@ -1,5 +1,19 @@
 {
   "framework": null,
   "installCommand": "",
-  "buildCommand": ""
+  "buildCommand": "",
+  "headers": [
+    {
+      "source": "/assets/cv/Ali_Haider_CV_Technical_Lead.pdf",
+      "headers": [{ "key": "Content-Disposition", "value": "attachment; filename=\"Ali_Haider_CV_Technical_Lead.pdf\"" }]
+    },
+    {
+      "source": "/assets/cv/Ali_Haider_CV_AI_Engineer.pdf",
+      "headers": [{ "key": "Content-Disposition", "value": "attachment; filename=\"Ali_Haider_CV_AI_Engineer.pdf\"" }]
+    },
+    {
+      "source": "/assets/cv/Ali_Haider_CV_Software_Engineer.pdf",
+      "headers": [{ "key": "Content-Disposition", "value": "attachment; filename=\"Ali_Haider_CV_Software_Engineer.pdf\"" }]
+    }
+  ]
 }
